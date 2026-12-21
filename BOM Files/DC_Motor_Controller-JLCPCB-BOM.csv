@@ -1,0 +1,90 @@
+﻿No.,Quantity,Comment,Designator,Footprint,Value,Supplier Part,Supplier,Product Link,JLCPCB Price,LCSC Price,Line Total (USD)
+1,1,PS1240P02BT,BZ1,Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm,PS1240P02BT,C76871,LCSC,https://www.lcsc.com/product-detail/buzzers_tdk-ps1240p02bt_C76871.html,0.1994,,0.1994
+2,5,470uF 50V,"C1,C2,C54-C56",CP_Radial_D12.5mm_P5.00mm,470uF 50V,C178708,LCSC,https://www.lcsc.com/product-detail/aluminum-electrolytic-capacitors-leaded_panasonic-eeufr1h471_C178708.html,0.8973,,4.4865
+3,1,2.2uF 50V X7R,C3,C_1210_3225Metric,2.2uF 50V X7R,C86054,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm32er72a225ka35l_C86054.html,0.2647,,0.2647
+4,2,2.2uF 100V X7R,"C5,C6",C_1210_3225Metric,2.2uF 100V X7R,C6112656,LCSC,https://www.lcsc.com/product-detail/C6112656.html,0.2402,,0.4804
+5,1,2.2nF 50V X7R,C7,C_0402_1005Metric,2.2nF 50V X7R,C126534,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gcm155r71h222ka37d_C126534.html,0.0064,,0.0064
+6,2,22uF 25V X7R,"C8,C9",C_1210_3225Metric,22uF 25V X7R,C2168048,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_taiyo-yuden-tmk325b7226kmht_C2168048.html,1.2604,,2.5208
+7,2,3.3nF 50V X7R,"C10,C14",C_0603_1608Metric,3.3nF 50V X7R,C1613,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10b332kb8nnnc_C1613.html,0.0062,,0.0124
+8,1,56pF 50V C0G,C11,C_0603_1608Metric,56pF 50V C0G,C107053,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603jrnpo9bn560_C107053.html,0.004,,0.0040
+9,1,10uF 25V X7R,C12,C_1210_3225Metric,10uF 25V X7R,C2918497,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samwha-capacitor-cs3225x7r106k250nrk_C2918497.html,0.2122,,0.2122
+10,31,100nF 50V X7R,"C4,C13,C19,C21-C24,C26,C28,C29,C32,C34-C44,C47,C50-C53,C64,C68-C70",C_0603_1608Metric,100nF 50V X7R,C14663,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r9bb104_C14663.html,0.0044,,0.1364
+11,2,22uF 16V X5R,"C15,C16",C_1206_3216Metric,22uF 16V X5R,C5448976,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_cctc-tcc1206x5r226k160ht_C5448976.html,0.0813,,0.1626
+12,2,10uF 10V X7R,"C17,C18",C_0805_2012Metric,10uF 10V X7R,C5189822,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samwha-capacitor-cs2012x7r106m100nre_C5189822.html,0.0823,,0.1646
+13,1,4.7uF 16V X7R,C20,C_0805_2012Metric,4.7uF 16V X7R,C277499,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0805kkx7r7bb475_C277499.html,0.0543,,0.0543
+14,2,1uF 25V X7R,"C25,C27",C_0603_1608Metric,1uF 25V X7R,C29936,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10b105ka8nnnc_C29936.html,0.0082,,0.0164
+15,2,27pF 50V C0G,"C30,C31",C_0603_1608Metric,27pF 50V C0G,C107045,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603jrnpo9bn270_C107045.html,0.004,,0.0080
+16,1,10nF 50V X7R,C33,C_0603_1608Metric,10nF 50V X7R,C57112,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fh-guangdong-fenghua-advanced-tech-0603b103k500nt_C57112.html,0.0039,,0.0039
+17,1,10uF 25V X7R,C45,C_1206_3216Metric,10uF 25V X7R,C14860,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl31b106kahnnne_C14860.html,0.0639,,0.0639
+18,3,1uF 50V X7R,"C46,C48,C49",C_0805_2012Metric,1uF 50V X7R,C344178,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_cctc-tcc0805x7r105k500dts_C344178.html,0.0158,,0.0474
+19,2,2.2uF 100V X7R,"C57,C59",C_1210_3225Metric,2.2uF 100V X7R,C86054,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm32er72a225ka35l_C86054.html,0.2647,,0.5294
+20,2,100nF 100V X7R,"C58,C60",C_0603_1608Metric,100nF 100V X7R,C113803,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r0bb104_C113803.html,0.0113,,0.0226
+21,1,100nF 100V X7R,C61,C_1206_3216Metric,100nF 100V X7R,C107181,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc1206kkx7r0bb104_C107181.html,0.0266,,0.0266
+22,2,1nF 100V C0G (DNP - do not fit),"C62,C63",C_0805_2012Metric,1nF 100V C0G,,,,,,
+23,3,220pF 50V C0G,C65-C67,C_0603_1608Metric,220pF 50V C0G,C27675,LCSC,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10c221jb8nnnc_C27675.html,0.007,,0.0210
+24,1,MMSZ5245B 15V,D1,D_SOD-123,MMSZ5245B 15V,C129730,LCSC,https://www.lcsc.com/product-detail/zener-diodes_onsemi-mmsz5245bt1g_C129730.html,0.0367,,0.0367
+25,1,SMCJ30CA,D2,D_SMC,SMCJ30CA,C151281,LCSC,https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_littelfuse-smcj30ca_C151281.html,0.3995,,0.3995
+26,5,LED green (LTST-C191KGKT),D3-D7,LED_0603_1608Metric,LED green (LTST-C191KGKT),C125098,LCSC,https://www.lcsc.com/product-detail/led-indication-discrete_lite-on-ltst-c191kgkt_C125098.html,0.0198,,0.0990
+27,1,BAT54WS,D8,D_SOD-323,BAT54WS,C124205,LCSC,https://www.lcsc.com/product-detail/schottky-diodes_diodes-incorporated-bat54ws-7-f_C124205.html,0.1404,,0.1404
+28,2,US1D,"D9,D10",D_SMA,US1D,C467002,LCSC,https://www.lcsc.com/product-detail/fast-recovery-high-efficiency-diodes_vishay-intertech-us1d-e3-61t_C467002.html,0.1145,,0.2290
+29,1,LED red (FAULT),D11,LED_0603_1608Metric,LED red (FAULT),C3030991,LCSC,https://www.lcsc.com/product-detail/light-emitting-diodes-led_wurth-elektronik-150060rs75000_C3030991.html,0.2165,,0.2165
+30,1,LED green (RUN),D12,LED_0603_1608Metric,LED green (RUN),C5252984,LCSC,https://www.lcsc.com/product-detail/light-emitting-diodes-led_wurth-elektronik-150060gs75000_C5252984.html,0.249,,0.2490
+31,1,15A ATO 32VDC,F1,FuseHolder_Blade_ATO_Littelfuse_FLR_178.6165,15A ATO 32VDC,C142684,LCSC,https://www.lcsc.com/product-detail/automotive-fuses_littelfuse-0287015-pxcn_C142684.html,0.1175,,0.1175
+32,1,Fuse holder for F1 (Littelfuse 178.6165),F1,FuseHolder_Blade_ATO_Littelfuse_FLR_178.6165,Fuse holder for F1 (Littelfuse 178.6165),C207061,LCSC,https://www.lcsc.com/product-detail/fuseholders_littelfuse-178-6165-0002_C207061.html,2.3123,,2.3123
+33,1,220R@100MHz,FB1,L_0603_1608Metric,220R@100MHz,C80165,LCSC,https://www.lcsc.com/product-detail/ferrite-beads_murata-electronics-blm18pg221sn1d_C80165.html,0.015,,0.0150
+34,1,Heatsink,HS1,,Heatsink,,,,,,
+35,2,"Screw terminal 2-pin 5.08mm (24V_IN, MOTOR)","J1,J6",TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,"Screw terminal 2-pin 5.08mm (24V_IN, MOTOR)",C89120,LCSC,https://www.lcsc.com/product-detail/screw-terminal-blocks_phoenix-contact-1711725_C89120.html,1.0633,,2.1266
+36,2,"JST PH 4-pin (UART, I2C_DISPLAY)","J2,J3",JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,"JST PH 4-pin (UART, I2C_DISPLAY)",C131334,LCSC,https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b4b-ph-k-s-lf-sn_C131334.html,0.0409,,0.0818
+37,1,SWD 2x5 1.27mm,J4,PinHeader_2x05_P1.27mm_Vertical_SMD,SWD 2x5 1.27mm,C5155080,LCSC,https://www.lcsc.com/product-detail/pin-headers_samtec-ftsh-105-01-l-dv-k_C5155080.html,1.6398,,1.6398
+38,1,EXT_CTRL 6-pin 3.81mm,J5,"PhoenixContact_MCV_1,5_6-G-3.81_1x06_P3.81mm_Vertical",EXT_CTRL 6-pin 3.81mm,C480538,LCSC,https://www.lcsc.com/product-detail/pluggable-system-terminal-block_phoenix-contact-1803468_C480538.html,1.3727,,1.3727
+39,1,JST PH 5-pin (ENCODER),J7,JST_PH_B5B-PH-K_1x05_P2.00mm_Vertical,JST PH 5-pin (ENCODER),C157993,LCSC,https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b5b-ph-k-s-lf-sn_C157993.html,0.0533,,0.0533
+40,1,Pin header 1x4 2.54mm (OLED_I2C),J8,PinHeader_1x04_P2.54mm_Vertical,Pin header 1x4 2.54mm (OLED_I2C),C2691448,LCSC,https://www.lcsc.com/product-detail/pin-headers_xfcn-pz254v-11-04p_C2691448.html,0.0258,,0.0258
+41,1,BOOT0 solder jumper,JP1,SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,BOOT0 solder jumper,,,,,,
+42,1,68uH,L1,L_Coilcraft_MSS1246T-XXX,68uH,,,,,,
+43,1,2.2uH,L2,L_Coilcraft_XAL4020-XXX,2.2uH,C3151182,LCSC,https://www.lcsc.com/product-detail/power-inductors_coilcraft-xal4020-222mec_C3151182.html,1.4753,,1.4753
+44,1,SUD50P06-15,Q1,TO-252-2,SUD50P06-15,C141584,LCSC,https://www.lcsc.com/product-detail/mosfets_vishay-intertech-sud50p06-15-ge3_C141584.html,3.426,,3.4260
+45,2,2N7002,"Q2,Q7",SOT-23,2N7002,C65189,LCSC,https://www.lcsc.com/product-detail/mosfets_nexperia-2n7002-215_C65189.html,0.0155,,0.0310
+46,4,BSC040N08NS5,Q3-Q6,TDSON-8-1,BSC040N08NS5,C534333,LCSC,https://www.lcsc.com/product-detail/mosfets_infineon-technologies-bsc040n08ns5_C534333.html,1.306,,5.2240
+47,1,47k 1%,R1,R_0603_1608Metric,47k 1%,C25819,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4702t5e_C25819.html,0.0033,,0.0033
+48,3,1M 1%,"R2,R56,R75",R_0603_1608Metric,1M 1%,C22935,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1004t5e_C22935.html,0.0015,,0.0045
+49,7,100k 1%,"R3,R4,R8,R9,R35,R58,R80",R_0603_1608Metric,100k 1%,C25803,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html,0.002,,0.0140
+50,1,453k 1%,R5,R_0603_1608Metric,453k 1%,C3013202,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_fojan-frc0603f4533ts_C3013202.html,0.0016,,0.0016
+51,1,49.9k 1%,R6,R_0603_1608Metric,49.9k 1%,C23184,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4992t5e_C23184.html,0.0022,,0.0022
+52,1,301k 1%,R7,R_0603_1608Metric,301k 1%,C2933194,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_fojan-frc0603f3013ts_C2933194.html,0.0015,,0.0015
+53,22,10k 1%,"R10,R15,R23,R25,R27,R29,R36-R43,R45,R47,R49,R51,R52,R55,R57,R63",R_0603_1608Metric,10k 1%,C25804,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html,0.0017,,0.0374
+54,10,4.7k 1%,"R11,R19,R20,R31-R34,R65,R67,R69",R_0603_1608Metric,4.7k 1%,C23162,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html,0.0016,,0.0160
+55,1,1.5k 1%,R12,R_0603_1608Metric,1.5k 1%,C22843,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1501t5e_C22843.html,0.0015,,0.0015
+56,1,680R 1%,R13,R_0603_1608Metric,680R 1%,C23228,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf6800t5e_C23228.html,0.002,,0.0020
+57,13,1k 1%,"R14,R21,R22,R24,R26,R28,R30,R66,R68,R70,R76-R78",R_0603_1608Metric,1k 1%,C21190,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html,0.0015,,0.0195
+58,1,100k 0.1%,R16,R_0603_1608Metric,100k 0.1%,C122538,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07100kl_C122538.html,0.0196,,0.0196
+59,1,6.8k 0.1%,R17,R_0603_1608Metric,6.8k 0.1%,C861539,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd076k8l_C861539.html,0.0323,,0.0323
+60,2,100R 1%,"R18,R79",R_0603_1608Metric,100R 1%,C22775,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1000t5e_C22775.html,0.0016,,0.0032
+61,4,10R 1%,"R44,R46,R48,R50",R_0805_2012Metric,10R 1%,C17415,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0805w8f100jt5e_C17415.html,0.0036,,0.0144
+62,1,30.1k 1%,R53,R_0603_1608Metric,30.1k 1%,C137745,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rc0603fr-0730k1l_C137745.html,0.0016,,0.0016
+63,1,27k 1%,R54,R_0603_1608Metric,27k 1%,C22967,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf2702t5e_C22967.html,0.0018,,0.0018
+64,1,8.2k 1%,R59,R_0603_1608Metric,8.2k 1%,C25981,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf8201t5e_C25981.html,0.002,,0.0020
+65,2,4.7R 1% 0.5W (DNP - do not fit),"R60,R61",R_1206_3216Metric,4.7R 1% 0.5W,,,,,,
+66,1,1mR shunt 4-terminal,R62,R_Shunt_Isabellenhuette_BVR4026,1mR shunt 4-terminal,,,,,,
+67,1,10k NTC,R64,R_0603_1608Metric,10k NTC,C13564,LCSC,https://www.lcsc.com/product-detail/ntc-thermistors_murata-electronics-ncp18xh103f03rb_C13564.html,0.0364,,0.0364
+68,2,1k 0.1%,"R71,R74",R_0603_1608Metric,1k 0.1%,C110776,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd071kl_C110776.html,0.0279,,0.0558
+69,1,18.7k 0.1%,R72,R_0603_1608Metric,18.7k 0.1%,C2686443,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_viking-tech-arg03btc1872_C2686443.html,0.0206,,0.0206
+70,1,1.07k 0.1%,R73,R_0603_1608Metric,1.07k 0.1%,C705820,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603bre071k07l_C705820.html,0.03,,0.0300
+71,1,10k potentiometer,RV1,Potentiometer_Alps_RK09K_Single_Vertical,10k potentiometer,C209779,LCSC,https://www.lcsc.com/product-detail/potentiometers-variable-resistors_alpsalpine-rk09k1130a5r_C209779.html,0.8435,,0.8435
+72,1,RESET,SW1,SW_SPST_TL3342,RESET,C2886898,LCSC,https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f160qg_C2886898.html,0.5748,,0.5748
+73,2,"SPDT slide switch (FWD/REV, RUN)","SW2,SW3",SW_E-Switch_EG1271_SPDT,"SPDT slide switch (FWD/REV, RUN)",C3664602,LCSC,https://www.lcsc.com/product-detail/slide-switches_e-switch-eg1271_C3664602.html,4.2679,,8.5358
+74,4,"Test point red (VIN, 12V, 5V, 3V3)","TP1,TP3-TP5",TestPoint_Keystone_5010-5014_Multipurpose,"Test point red (VIN, 12V, 5V, 3V3)",C2906765,LCSC,https://www.lcsc.com/product-detail/test-points-test-rings_keystone-5010_C2906765.html,0.4706,,1.8824
+75,2,Test point black (GND),"TP2,TP6",TestPoint_Keystone_5010-5014_Multipurpose,Test point black (GND),C238127,LCSC,https://www.lcsc.com/product-detail/test-points-test-rings_keystone-5011_C238127.html,0.3664,,0.7328
+76,36,Test pad 1mm (bare PCB pad),TP7-TP42,TestPoint_Pad_D1.0mm,Test pad 1mm (bare PCB pad),,,,,,
+77,1,LM5164DDA,U1,HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm,LM5164DDA,C477928,LCSC,https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-lm5164ddar_C477928.html,5.9532,,5.9532
+78,1,TPS62133,U2,VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,TPS62133,C73973,LCSC,https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tps62133rgtr_C73973.html,1.8026,,1.8026
+79,1,AP7361C-33E,U3,SOT-223-3_TabPin2,AP7361C-33E,C500795,LCSC,https://www.lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_diodes-incorporated-ap7361c-33e-13_C500795.html,1.2018,,1.2018
+80,1,STM32G431CBT6,U4,LQFP-48_7x7mm_P0.5mm,STM32G431CBT6,C529355,LCSC,https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_stmicroelectronics-stm32g431cbt6_C529355.html,4.1653,,4.1653
+81,1,74HC14,U5,TSSOP-14_4.4x5mm_P0.65mm,74HC14,C5606,LCSC,https://www.lcsc.com/product-detail/inverters_nexperia-74hc14pw-118_C5606.html,0.0979,,0.0979
+82,5,74LVC1G11,U6-U10,SOT-363_SC-70-6,74LVC1G11,C529281,LCSC,https://www.lcsc.com/product-detail/logic-gates_texas-instruments-sn74lvc1g11dckr_C529281.html,0.1696,,0.8480
+83,1,HIP4082IBZ,U11,SOIC-16_3.9x9.9mm_P1.27mm,HIP4082IBZ,C50123,LCSC,https://www.lcsc.com/product-detail/gate-drivers_renesas-hip4082ibzt_C50123.html,2.4767,,2.4767
+84,1,LM393DR,U12,SOIC-8_3.9x4.9mm_P1.27mm,LM393DR,C67470,LCSC,https://www.lcsc.com/product-detail/comparators_texas-instruments-lm393dr_C67470.html,0.059,,0.0590
+85,1,74LVC14APW,U13,TSSOP-14_4.4x5mm_P0.65mm,74LVC14APW,C6066,LCSC,https://www.lcsc.com/product-detail/inverters_nexperia-74lvc14apw-118_C6066.html,0.1429,,0.1429
+86,1,INA240A2D,U14,SOIC-8_3.9x4.9mm_P1.27mm,INA240A2D,C2060768,LCSC,https://www.lcsc.com/product-detail/current-sense-amplifiers_texas-instruments-ina240a2dr_C2060768.html,2.1918,,2.1918
+87,1,LM339,U15,SOIC-14_3.9x8.7mm_P1.27mm,LM339,C7948,LCSC,https://www.lcsc.com/product-detail/comparators_texas-instruments-lm339dr_C7948.html,0.2296,,0.2296
+88,1,24MHz,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,24MHz,C596897,LCSC,https://www.lcsc.com/product-detail/crystals_abracon-llc-abm8-24-000mhz-b2-t_C596897.html,0.4006,,0.4006
+,,,,,,,,,,Priced parts total,61.1750
